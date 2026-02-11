@@ -28,7 +28,7 @@ int main()
     }
 
     // thanks for playing message
-
+//   cout << " Thanks for playing! " << endl;
     // victory message ( Runs only after the loop ends)
     cout << " Congratulation! You found it in " << attempts << " attempts!" << endl;
 
